@@ -129,8 +129,8 @@ a:hover { text-decoration-thickness: 2px; }
 .net-svg { display: block; width: 100%; height: auto; overflow: visible; }
 .net-edge { stroke: var(--rule); stroke-width: 1; transition: stroke 0.25s, stroke-width 0.25s, opacity 0.25s; }
 .net-node { fill: var(--glass); stroke: var(--ink-soft); stroke-width: 1.5; transition: fill 0.25s, stroke 0.25s; }
-.net-label { font-family: var(--sans); font-size: 15px; fill: var(--ink-soft); }
-.net-out { font-family: var(--sans); font-size: 15px; font-weight: 600; fill: var(--ink); }
+.net-label { font-family: var(--sans); font-size: 17px; fill: var(--ink-soft); }
+.net-out { font-family: var(--sans); font-size: 17px; font-weight: 600; fill: var(--ink); }
 .net-input { cursor: pointer; }
 .net-input:focus { outline: none; }
 .net-input .net-hit { fill: transparent; }
