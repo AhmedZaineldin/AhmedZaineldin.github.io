@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahmed Zaineldin, AI and machine learning engineer</title>
+  <meta name="description" content="Ahmed Zaineldin is an AI and machine learning engineer with an MS in Bioengineering from the University of Louisville. Publications, live demos, projects and CV.">
+  <meta property="og:title" content="Ahmed Zaineldin">
+  <meta property="og:description" content="AI and machine learning engineer: publications, live demos, projects and CV.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="topbar-name" href="#top">Ahmed Zaineldin</a>
+    <nav class="topbar-nav" aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#demos">Demos</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a class="topbar-cv" href="assets/cv/AhmedZaineldin_CV.pdf">CV</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1 class="hero-name">Ahmed<br>Zaineldin</h1>
+        <p class="hero-motto">Learn something, build something, share it.</p>
+        <p class="hero-lede">I'm an AI and machine learning engineer with a biomedical engineering background. I've built models for brain MRI, cancer tissue, sports results, photos and customer chat, and I like them to explain their answers.</p>
+        <p class="hero-meta">MS in Bioengineering from the University of Louisville, focused on machine learning and bioimaging. Based in Louisville, KY, and open to relocating.</p>
+        <ul class="hero-links">
+          <li><a class="btn btn-solid" href="assets/cv/AhmedZaineldin_CV.pdf" download>Download CV</a></li>
+          <li><a class="btn" href="mailto:1ahmedzain1@gmail.com">Email me</a></li>
+          <li><a class="textlink" href="https://github.com/AhmedZaineldin">GitHub</a></li>
+          <li><a class="textlink" href="https://huggingface.co/AhmedZaineldin">Hugging Face</a></li>
+          <li><a class="textlink" href="https://www.linkedin.com/in/ahmed-zaineldin-00b339250/">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <figure class="net">
+        <svg id="net" class="net-svg" viewBox="0 0 660 470" role="group" aria-labelledby="net-caption"></svg>
+        <figcaption class="net-caption" id="net-caption" aria-live="polite">
+          <span class="net-pick">The kinds of data I've built models for. Pick one to see what I did with it.</span>
+          <span class="net-detail"></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-h">
+      <h2 class="section-title" id="research-h">Research</h2>
+      <div class="section-body">
+        <p class="section-intro">I test model families against each other under the same conditions, then check what each one is actually looking at. In my work, classical machine learning, CNNs, YOLO, plain Vision Transformers and Swin Transformers all get the same data, the same training budget and the same metrics. Both papers are under review.</p>
+
+        <ol class="pubs" reversed>
+          <li class="pub">
+            <p class="pub-title">A Two-Stage Swin-Transformer Cascade with Chromogen-Cluster Input for HER2-IHC Scoring in Breast Cancer Histopathology</p>
+            <p class="pub-authors"><strong>Zaineldin, A.</strong>, Balaha, H. M., Ali, K. M., Alghamdi, N., Sivakumar, N., Basheer, S., &amp; El-Baz, A.</p>
+            <p class="pub-venue"><em>Technology in Cancer Research &amp; Treatment</em> <span class="status">Under review</span></p>
+            <p class="pub-summary">A head-to-head comparison of a CNN (ResNet-50), a plain ViT (EVA-02), a YOLO-26 classifier and a Swin Transformer for scoring HER2 in breast-cancer tissue. The best design is a two-stage Swin cascade: one stage finds tumour patches, the next grades them 1+, 2+ or 3+ using an extra chromogen-cluster channel. It reached 97.9% F1, averaged over five runs. Without changes, it also transferred to the BreakHis and LungHist700 datasets, and a pathologist reviewed which heatmap method explains it best.</p>
+          </li>
+          <li class="pub">
+            <p class="pub-title">Explainable Radiomic Machine Learning Framework for Multi-Class Brain Tumor Classification using T1-Weighted Contrast-Enhanced MRI</p>
+            <p class="pub-authors"><strong>Zaineldin, A.</strong>, &amp; Balaha, H. M.</p>
+            <p class="pub-venue">AITI 2026: Artificial Intelligence in Therapeutic Innovation, Springer Nature <span class="status">Under review</span></p>
+            <p class="pub-summary">Classifies glioma, meningioma and pituitary tumours from 3,064 MRI slices using handcrafted texture features instead of a black-box network. Classifiers, scalers and class-balancing methods were compared with Bayesian tuning, and an SVM came out best at 93.2% accuracy. SHAP shows which intensity and texture features drive each prediction.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="demos" aria-labelledby="demos-h">
+      <h2 class="section-title" id="demos-h">Demos you can run</h2>
+      <div class="section-body">
+        <p class="section-intro">These image classifiers run entirely in your browser with ONNX Runtime Web, so your photos never leave your device. The first run downloads the model, which can take a moment.</p>
+
+        <article class="demo">
+          <img class="demo-img" src="assets/img/flowers.jpg" alt="A bromeliad flower, one of the example images" width="500" height="528" loading="lazy">
+          <div class="demo-text">
+            <h3 class="demo-title">Flowers102 hybrid classifier</h3>
+            <p>Identifies 102 flower species. A ResNet-50 and a ViT-B/16 work together, and the model is quantized to 8-bit to make the download smaller.</p>
+            <p class="tags">PyTorch, ResNet-50, Vision Transformer, 8-bit quantization</p>
+            <div class="demo-actions">
+              <button class="btn btn-solid" type="button" data-demo="https://ahmedzaineldin-flowers102-hybrid-classifier.static.hf.space" aria-expanded="false">Try it here</button>
+              <a class="textlink" href="https://huggingface.co/spaces/AhmedZaineldin/flowers102-hybrid-classifier">Open on Hugging Face</a>
+            </div>
+          </div>
+          <div class="demo-frame" hidden></div>
+        </article>
+
+        <article class="demo">
+          <img class="demo-img" src="assets/img/foodbig.jpg" alt="A steak with green beans, one of the example images" width="512" height="512" loading="lazy">
+          <div class="demo-text">
+            <h3 class="demo-title">FoodVision Big</h3>
+            <p>Recognises 101 kinds of food from a photo. An EfficientNet-B2 fine-tuned on the Food-101 dataset.</p>
+            <p class="tags">PyTorch, EfficientNet-B2, transfer learning, Food-101</p>
+            <div class="demo-actions">
+              <button class="btn btn-solid" type="button" data-demo="https://ahmedzaineldin-foodsnapv2.static.hf.space" aria-expanded="false">Try it here</button>
+              <a class="textlink" href="https://huggingface.co/spaces/AhmedZaineldin/FoodSnapV2">Open on Hugging Face</a>
+            </div>
+          </div>
+          <div class="demo-frame" hidden></div>
+        </article>
+
+        <article class="demo">
+          <img class="demo-img" src="assets/img/foodmini.jpg" alt="A plate of sushi, one of the example images" width="512" height="384" loading="lazy">
+          <div class="demo-text">
+            <h3 class="demo-title">FoodVision Mini</h3>
+            <p>The small version: tells pizza, steak and sushi apart. It's where the larger model started.</p>
+            <p class="tags">PyTorch, EfficientNet-B2, ONNX</p>
+            <div class="demo-actions">
+              <button class="btn btn-solid" type="button" data-demo="https://ahmedzaineldin-foodvisionmini.static.hf.space" aria-expanded="false">Try it here</button>
+              <a class="textlink" href="https://huggingface.co/spaces/AhmedZaineldin/FoodVisionMini">Open on Hugging Face</a>
+            </div>
+          </div>
+          <div class="demo-frame" hidden></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-h">
+      <h2 class="section-title" id="projects-h">Projects</h2>
+      <div class="section-body">
+        <article class="project project-feature">
+          <img class="project-img" src="assets/img/arm.jpg" alt="The 6-axis robotic arm on its base, with a scalpel, forceps and scissors laid out beside it" width="1200" height="898" loading="lazy">
+          <div class="project-text">
+            <h3 class="project-title">Surgical assisting robotic arm</h3>
+            <p>A 6-axis arm that hands surgeons their tools. The surgeon asks for a tool by name, a YOLOv8s model finds it on the tray, and the arm picks it up with an electromagnet. An open-hand gesture releases it. The model tells the surgical tools apart with 98% accuracy, and the whole arm cost under $500.</p>
+            <p class="project-note">Final-year project at Alexandria University, built with a team of eight.</p>
+            <p class="tags">YOLOv8, OpenCV, MediaPipe, speech recognition, Raspberry Pi 5</p>
+            <a class="textlink" href="https://github.com/AhmedZaineldin/Robotic-Arm-with-computer-vision-and-speech-recognition">View code on GitHub</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3 class="project-title">Matchup predictor for UFC and basketball</h3>
+            <p class="award">Bounty award, KYX Hackathon</p>
+            <p>Predicts who wins a UFC fight or a basketball game, and explains which stats drove the call. I built it alone in under 24 hours, from collecting the data to a local web app. It tests 4,032 combinations of model, scaler, class-balancing and outlier method per dataset, alongside PyTorch models and pretrained tabular models such as TabPFN. Accuracy went from a 50% baseline to 80%.</p>
+            <p class="tags">scikit-learn, PyTorch, Optuna, TabPFN, TabTransformer</p>
+            <p class="project-links">
+              <a class="textlink" href="https://github.com/AhmedZaineldin/matchup-predictor">View code on GitHub</a>
+              <a class="textlink" href="https://www.kaggle.com/datasets/ahmedzaineldin01/matchupfeatures">Dataset on Kaggle</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-text">
+            <h3 class="project-title">PyTorch bootcamp exercises</h3>
+            <p>My solutions to the PyTorch for Deep Learning bootcamp: tensors, CNNs, transfer learning, experiment tracking, a replication of the Vision Transformer paper, and deployment with Gradio. The demos above came out of this work.</p>
+            <p class="tags">PyTorch, Jupyter, Gradio</p>
+            <a class="textlink" href="https://github.com/AhmedZaineldin/pytorch-bootcamp-exercises">View code on GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-h">
+      <h2 class="section-title" id="experience-h">Experience</h2>
+      <div class="section-body">
+        <ol class="timeline">
+          <li class="role">
+            <p class="role-when">Aug 2026 to now</p>
+            <div class="role-what">
+              <h3 class="role-title">Graduate research assistant, AHEAD Lab</h3>
+              <p class="role-org">University of Louisville, Louisville, KY</p>
+              <ul class="role-points">
+                <li>Map how faculty work today, and write down the rules, exceptions and handoffs that AI-assisted processes will need to follow.</li>
+                <li>Help design a shared AI lab space for running local models, demos and reproducible environments.</li>
+                <li>Test locally hosted models and software for cases where sensitive data can't go to outside services.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-when">Oct to Dec 2025</p>
+            <div class="role-what">
+              <h3 class="role-title">AI engineer intern, ArabIQ</h3>
+              <p class="role-org">AI solutions startup, remote</p>
+              <ul class="role-points">
+                <li>Built Arabic and English customer-support chatbots that run around the clock and cut support workload by over 60%.</li>
+                <li>Built models that forecast demand and recommend products from customer behaviour, raising conversion rates by up to 35%.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-when">Aug 2023</p>
+            <div class="role-what">
+              <h3 class="role-title">Technical trainee, Siemens Healthineers</h3>
+              <p class="role-org">Alexandria, Egypt</p>
+              <ul class="role-points">
+                <li>Installed and configured radiology imaging systems at hospitals and clinics.</li>
+                <li>Resolved 90% of support cases on the first site visit, and cut system setup time by 30% with a better installation workflow.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subhead">Education</h3>
+        <ol class="timeline">
+          <li class="role">
+            <p class="role-when">Jan to Dec 2026</p>
+            <div class="role-what">
+              <h3 class="role-title">MS Bioengineering, machine learning and bioimaging</h3>
+              <p class="role-org">University of Louisville, J.B. Speed School of Engineering. GPA 3.96</p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="role-when">2020 to 2025</p>
+            <div class="role-what">
+              <h3 class="role-title">BEng Biomedical Engineering</h3>
+              <p class="role-org">Alexandria University, Faculty of Engineering</p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="subhead">Skills</h3>
+        <dl class="skills">
+          <dt>Languages</dt><dd>Python, MATLAB, LaTeX</dd>
+          <dt>Machine learning</dt><dd>PyTorch, scikit-learn, YOLO, Hugging Face, RAG, AI agents, data preprocessing</dd>
+          <dt>Platforms</dt><dd>Linux, Windows, Git, Google Colab, Raspberry Pi, Arduino</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="certificates" aria-labelledby="certificates-h">
+      <h2 class="section-title" id="certificates-h">Certificates</h2>
+      <div class="section-body">
+        <ul class="certs">
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">PyTorch for Deep Learning Bootcamp</p>
+              <p class="cert-from">Udemy, 52 hours, Dec 2026</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/pytorch-bootcamp.pdf">View</a> <a class="textlink" href="https://ude.my/UC-bcf9bdcc-2afd-4dad-a16b-061745a76aba">Verify</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">Claude 101</p>
+              <p class="cert-from">Claude Academy, Dec 2026</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/claude-101.pdf">View</a> <a class="textlink" href="https://academy.claude.com/verify/dd2d5a2620585b2167da9fbb2ec3b9ac">Verify</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">Responsible Conduct of Research, basic course</p>
+              <p class="cert-from">CITI Program, Sep 2026, valid to Sep 2029</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/citi-rcr-basic.pdf">View</a> <a class="textlink" href="https://www.citiprogram.org/verify/?wcedc5e6f-7a91-4b9e-927d-fbe4c30eb968-79806322">Verify</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">Python for Data Science, AI &amp; Development</p>
+              <p class="cert-from">IBM on Coursera, Mar 2024</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/ibm-python-data-science.pdf">View</a> <a class="textlink" href="https://coursera.org/verify/DJCRWTYN3AUV">Verify</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">Introduction to Artificial Intelligence</p>
+              <p class="cert-from">IBM on Coursera, Feb 2024</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/ibm-intro-ai.pdf">View</a> <a class="textlink" href="https://coursera.org/verify/Q8QCYGFSLUQP">Verify</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">Practical Applications of Bioinformatics</p>
+              <p class="cert-from">GSK Academy with the Syndicate of Scientific Professions, Alexandria, 30 hours, 2023</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/gsk-bioinformatics.pdf">View</a></p>
+          </li>
+          <li class="cert">
+            <div class="cert-what">
+              <p class="cert-name">English for Career Development</p>
+              <p class="cert-from">U.S. Department of State, Online Professional English Network, Feb 2022</p>
+            </div>
+            <p class="cert-links"><a class="textlink" href="assets/certificates/english-career-development.pdf">View</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-h">
+      <h2 class="section-title" id="contact-h">Get in touch</h2>
+      <div class="section-body">
+        <p class="contact-line">I'm looking for research and industry roles in medical imaging and applied machine learning. The quickest way to reach me is email.</p>
+        <p class="contact-email"><a href="mailto:1ahmedzain1@gmail.com">1ahmedzain1@gmail.com</a></p>
+        <ul class="hero-links">
+          <li><a class="btn btn-solid" href="assets/cv/AhmedZaineldin_CV.pdf" download>Download CV</a></li>
+          <li><a class="textlink" href="https://www.linkedin.com/in/ahmed-zaineldin-00b339250/">LinkedIn</a></li>
+          <li><a class="textlink" href="https://github.com/AhmedZaineldin">GitHub</a></li>
+          <li><a class="textlink" href="https://huggingface.co/AhmedZaineldin">Hugging Face</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Ahmed Zaineldin, updated December 2026.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
